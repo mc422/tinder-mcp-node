@@ -1,0 +1,44 @@
+[
+  {
+    "id": "age_preference",
+    "question": "What age range are you looking for in a partner?",
+    "type": "range",
+    "options": ["18-25", "26-35", "36-45", "46-55", "55+"],
+    "required": true
+  },
+  {
+    "id": "location_preference",
+    "question": "What's your preferred location for dating?",
+    "type": "select",
+    "options": ["Same city", "Within 10 miles", "Within 25 miles", "Any distance"],
+    "required": true
+  },
+  {
+    "id": "interests",
+    "question": "What are your main interests? (Select all that apply)",
+    "type": "multi_select",
+    "options": ["Sports", "Music", "Travel", "Food", "Movies", "Art", "Technology", "Fitness", "Reading", "Gaming"],
+    "required": true
+  },
+  {
+    "id": "relationship_goal",
+    "question": "What are you looking for?",
+    "type": "select",
+    "options": ["Casual dating", "Serious relationship", "Marriage", "Just friends", "Not sure yet"],
+    "required": true
+  },
+  {
+    "id": "personality_type",
+    "question": "How would you describe your personality?",
+    "type": "select",
+    "options": ["Introverted", "Extroverted", "Ambivert", "Prefer not to say"],
+    "required": false
+  },
+  {
+    "id": "deal_breakers",
+    "question": "What are your deal breakers? (Select all that apply)",
+    "type": "multi_select",
+    "options": ["Smoking", "Heavy drinking", "No job", "Different values", "Long distance", "Different lifestyle"],
+    "required": false
+  }
+]
